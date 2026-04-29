@@ -1,0 +1,62 @@
+{
+    "base": {
+        "grid": [2,3],
+        "agg": "lse",
+        "mag": "100X",
+        "clahe": false,
+
+        "folds": 5,
+
+        "size": 224,
+        "norm": true,
+        "extra": false,
+
+        "bs": 16,
+        "lr": 1e-4,
+        "epochs": 50,
+        "swap": 25
+
+    },
+
+    "aug": {
+        "use_aug": true,
+        "use_focal": false,
+        "use_sampler": false
+    },
+
+    "wrs": {
+        "use_aug": false,
+        "use_focal": false,
+        "use_sampler": true
+    },
+
+    "fl": {
+        "use_aug": false,
+        "use_focal": true,
+        "use_sampler": false
+    },
+
+    "aug+wrs": {
+        "use_aug": true,
+        "use_focal": false,
+        "use_sampler": true
+    },
+
+    "aug+fl": {
+        "use_aug": true,
+        "use_focal": true,
+        "use_sampler": false
+    },
+
+    "wrs+fl": {
+        "use_aug": false,
+        "use_focal": true,
+        "use_sampler": true
+    },
+
+    "aug+wrs+fl": {
+        "use_aug": true,
+        "use_focal": true,
+        "use_sampler": true
+    }
+}

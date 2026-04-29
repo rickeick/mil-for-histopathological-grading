@@ -1,0 +1,27 @@
+name: pibic
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - numpy<2
+
+  - pillow
+  - opencv
+  - albumentations
+
+  - scikit-learn
+  - matplotlib
+  - pandas
+  - tqdm
+  - rich
+  - gdown
+
+  - pytorch=2.2.*
+  - torchvision=0.17.*
+  - pytorch-cuda=11.8
+
+  - grad-cam

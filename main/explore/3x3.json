@@ -1,0 +1,82 @@
+{
+    "base": {
+        "folds": 5,
+
+        "size": 224,
+        "norm": true,
+        "extra": false,
+
+        "bs": 8,
+        "lr": 1e-4,
+        "epochs": 50,
+        "swap": 25,
+
+        "grid": [3,3],
+        "use_aug": false,
+        "use_focal": false,
+        "use_sampler": false
+    },
+
+    "avg-40X": {
+        "agg": "avg",
+        "mag": "40X",
+        "clahe": false
+    },
+    "avg-100X": {
+        "agg": "avg",
+        "mag": "100X",
+        "clahe": false
+    },
+    "avg-40X-clahe": {
+        "agg": "avg",
+        "mag": "40X",
+        "clahe": true
+    },
+    "avg-100X-clahe": {
+        "agg": "avg",
+        "mag": "100X",
+        "clahe": true
+    },
+
+    "lse-40X": {
+        "agg": "lse",
+        "mag": "40X",
+        "clahe": false
+    },
+    "lse-100X": {
+        "agg": "lse",
+        "mag": "100X",
+        "clahe": false
+    },
+    "lse-40X-clahe": {
+        "agg": "lse",
+        "mag": "40X",
+        "clahe": true
+    },
+    "lse-100X-clahe": {
+        "agg": "lse",
+        "mag": "100X",
+        "clahe": true
+    },
+
+    "att-40X": {
+        "agg": "att",
+        "mag": "40X",
+        "clahe": false
+    },
+    "att-100X": {
+        "agg": "att",
+        "mag": "100X",
+        "clahe": false
+    },
+    "att-40X-clahe": {
+        "agg": "att",
+        "mag": "40X",
+        "clahe": true
+    },
+    "att-100X-clahe": {
+        "agg": "att",
+        "mag": "100X",
+        "clahe": true
+    }
+}

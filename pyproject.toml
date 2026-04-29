@@ -1,0 +1,21 @@
+[project]
+name = "modules"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Modelos e utilitários de treinamento p/ DL"
+dependencies = [
+    "rich",
+    "numpy",
+    "torch",
+    "torchvision",
+    "scikit-learn",
+    "opencv-python",
+    "pillow",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["modules"]
